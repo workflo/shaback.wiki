@@ -56,7 +56,7 @@ The following listing is a typical example of a simple `~/.shaback.lua` config f
     backupName('alderaan')
     cryptoPassword('MySecretShabackPassword')
 
-See [CONFIG.md](https://github.com/workflo/shaback/blob/master/CONFIG.md) for a complete list of config options and their explanations.
+See [[Configuration]] for a complete list of config options and their explanations.
 
 Perform backups
 ---------------------------
