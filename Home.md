@@ -1,2 +1,3 @@
 * [[Quick start]]
 * [[Configuration]]
+* [[Development]]
