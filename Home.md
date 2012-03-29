@@ -1,4 +1,3 @@
-
 # Contents
 
-* [Configuration]
+* [Configuration](Configuration)
