@@ -1,3 +1,2 @@
-# Contents
-
+* [[Quick start]]
 * [[Configuration]]
