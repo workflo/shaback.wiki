@@ -1,3 +1,6 @@
+* [[Installation]]
 * [[Quick start]]
 * [[Configuration]]
 * [[Development]]
+* [[TODO]]
+* [[License]]
