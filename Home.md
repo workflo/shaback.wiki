@@ -1,3 +1,3 @@
-# Contents
+.h1 Contents
 
 * [[Configuration]]
