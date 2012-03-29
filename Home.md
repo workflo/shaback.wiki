@@ -1,1 +1,4 @@
-Welcome to the shaback wiki!
+
+# Contents
+
+* [Configuration]
