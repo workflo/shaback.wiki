@@ -79,4 +79,4 @@ Go to the directory where you want the restored file to be stored and start rest
 How it works
 ===========================
 
-See [DEVELOPER.md](https://github.com/workflo/shaback/blob/master/DEVELOPER.md).
+See [[Development]].
