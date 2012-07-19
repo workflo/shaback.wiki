@@ -1,6 +1,7 @@
 Restore
 -----------------------
 - "show dir" command that uses read cache
+- Optimization: Restore xattr as well
 - Have a web GUI
 - Search for different versions of a given file (by name)
 - Build Knoppix with shaback
