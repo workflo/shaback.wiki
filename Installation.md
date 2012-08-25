@@ -3,6 +3,8 @@
 ## Debian
 
 	sudo apt-get install cmake g++ libssl-dev libz-dev liblua5.1-dev libgdbm-dev libbz2-dev liblzma-dev
+        # Optionally:
+	sudo apt-get install liblzma-dev
 
 ## MacOS X
 
