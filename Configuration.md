@@ -5,12 +5,12 @@ Tells shaback which repository to use.
 
     repository('/mnt/backup-medium')
 
-oneFileSystem(bool)
+setOneFileSystem(bool)
 -------------------------
 
 Determines whether shaback should stick to one file system.
 
-    oneFileSystem(true)
+    setOneFileSystem(true)
 
 addDir(dir)
 -------------------------
@@ -40,26 +40,26 @@ This option is most usefull for large binary files that are usually barely modif
 
     addSplitPattern('*.vmdk')
 
-cryptoPassword(pw)
+setCryptoPassword(pw)
 -------------------------
 
 Sets the password used to encrypt and decrypt backup data.
 
-    cryptoPassword('xyz')
+    setCryptoPassword('xyz')
 
-backupName(name)
+setBackupName(name)
 -------------------------
 
 Sets the name of this backup set. The name is reflected in the suffix of the index file name created in your `<REPO_DIR>/index/` directory.
 
-    backupName('myBackupName')
+    setBackupName('myBackupName')
 
-showTotals(bool)
+setShowTotals(bool)
 -------------------------
 
 Determines whether totals are to be printed at the end of backup, restore and garbage collection.
 
-    showTotals(true)
+    setShowTotals(true)
 
 setKeepOldBackupsBoundaries(int all, int daily, int weekly)
 -------------------------
@@ -71,3 +71,10 @@ Sets the policies for keeping old backups' index files.
 For older backups monthly backups are kept.
 
     setKeepOldBackupsBoundaries(1, 7, 14)
+
+setVerbose(bool)
+-------------------------
+
+Defines whether to be more verbose. Defaults to false.
+
+    setVerbose(true)
