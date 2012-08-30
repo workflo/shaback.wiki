@@ -1,14 +1,14 @@
-repository(dir)
+setRepository(dir)
 -------------------------
 
 Tells shaback which repository to use.
 
-    repository('/mnt/backup-medium')
+    setRepository('/mnt/backup-medium')
 
 setOneFileSystem(bool)
 -------------------------
 
-Determines whether shaback should stick to one file system.
+Defines whether shaback should stick to one file system.
 
     setOneFileSystem(true)
 
@@ -57,7 +57,7 @@ Sets the name of this backup set. The name is reflected in the suffix of the ind
 setShowTotals(bool)
 -------------------------
 
-Determines whether totals are to be printed at the end of backup, restore and garbage collection.
+Defines whether totals are to be printed at the end of backup, restore and garbage collection.
 
     setShowTotals(true)
 
