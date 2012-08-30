@@ -43,9 +43,9 @@ Shaback can be customized with config files written in [Lua](http://www.lua.org)
 
 The following listing is a typical example of a simple `~/.shaback.lua` config file:
 
-    repository('/mnt/backup-medium')
+    setRepository('/mnt/backup-medium')
 
-    oneFileSystem(true)
+    setOneFileSystem(true)
 
     clearDirs()
     addDir('/home')
@@ -53,8 +53,8 @@ The following listing is a typical example of a simple `~/.shaback.lua` config f
     addExcludePattern('*~')
     addExcludePattern('*/*.tmp')
 
-    backupName('alderaan')
-    cryptoPassword('MySecretShabackPassword')
+    setBackupName('alderaan')
+    setCryptoPassword('MySecretShabackPassword')
 
 See [[Configuration]] for a complete list of config options and their explanations.
 
