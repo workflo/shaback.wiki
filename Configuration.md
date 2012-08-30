@@ -60,3 +60,11 @@ showTotals(bool)
 Determines whether totals are to be printed at the end of backup, restore and garbage collection.
 
     showTotals(true)
+
+setKeepOldBackupsBoundaries(int all, int daily, int weekly)
+-------------------------
+
+Sets the policies for keeping old backups' index files.
+`all` Number of days to keep all backups (default 1).
+`daily` Number of days to keep one daily backup (default 7).
+`weekly` Number of days to keep one weekly backup (default 14).
