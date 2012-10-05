@@ -5,7 +5,7 @@ Backup source is a local SSD. Repository is on a Qnap TS-210 with 256MB RAM, 800
 Backup source is about 100GB of normal Linux installation with source files and some VM images.
 
 {|
-! . !! Current xx/yy/... !! xx/... !! xxx/...  !! Remarks
+! . !! Current xx/yy/... (branch master) !! xx/... (branch onelevel_dir) !! xxx/... (branch onelevel_dir3)  !! Remarks
 |-
 |shaback init|| 1m14.214s ||   0m0.265s ||  0m7.226s || Much, much faster
 |-
@@ -17,3 +17,5 @@ Backup source is about 100GB of normal Linux installation with source files and 
 |-
 |fill-feeling || sparse, traversal slow || hand-full of files in each directory || about 100 files in each directory || Last column feels right :)
 |}
+
+Conclusion: For SOHO backup set the directory layout should be more compact: Just one level with the first 3 characters of the checksum.
