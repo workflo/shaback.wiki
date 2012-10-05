@@ -15,5 +15,5 @@ Backup source is about 100GB of normal Linux installation with source files and 
 |-
 |shaback gc ||  3m22.247s ||      0m36.271s || ? || System is Bound to directory traversal
 |-
-fill-feeling || sparse, traversal slow || hand-full of files in each directory || about 100 files in each directory || Last column feels right :)
+|fill-feeling || sparse, traversal slow || hand-full of files in each directory || about 100 files in each directory || Last column feels right :)
 |}
