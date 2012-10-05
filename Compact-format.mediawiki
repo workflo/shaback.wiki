@@ -13,13 +13,13 @@ Backup source is about 100GB of normal Linux installation with source files and 
 |-
 |shaback backup ||   1m18.371s ||            0m28.492s || 0m31.203s || ca. 125MB, mixed files
 |-
-|shaback gc ||  3m22.247s ||      0m36.271s || ? || System is Bound to directory traversal
+|shaback gc ||  3m22.247s ||      0m36.271s || <1s || System is Bound to directory traversal, blurred by https://github.com/workflo/shaback/issues/6 ?
 |-
 |fill-feeling || sparse, traversal slow || hand-full of files in each directory || about 100 files in each directory || Last column feels right :)
 |-
 | First full backup || about 8 + 2 + 2 hours || NA  || 7.5 hours || Entire filesystem, about 100GB
 |-
-| First gc || about 2 hours || NA || TBI || 
+| First gc || about 2 hours || NA || 40s (with read-cache) ||  
 |}
 
 
