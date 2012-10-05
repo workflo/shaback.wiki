@@ -49,3 +49,21 @@ Funny optimizations
 - Backup: Store smaller files within tree file
 - Restore files in the order of their storage directories (i.e. SHA-1 digests)
 - Multi-Threading: Scanning / Compressing / Writing can be de-coupled
+
+Efficient, Net-Based recovery over TCP
+-----------------------
+- On Server containing repository:
+
+     # shaback restore-server --pass 1234 xyz.sroot
+     shaback: Serving xyz.sroot on host:5678: 65 GB in 100544 files ...
+
+- On machine to be recovered:
+
+     # shaback restore-from host:5678
+     Enter Password: ****
+     shaback: OK to restore 65 GB in 100544 files? [Y/n]
+     shaback: Restoring ... 10% GB, 25% files, ETA 23 min
+
+- Server and Client use efficient zero-overhead TCP communication
+- Server can "look ahead" and load files to be transferred to the client
+- Client just writes files quickly ...
