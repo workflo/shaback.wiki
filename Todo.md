@@ -4,14 +4,24 @@ Restore
 - Optimization: Restore xattr as well
 - Have a web GUI
 - Search for different versions of a given file (by name)
+- Show how much is to be transferred during recovery, show progress bar and ETA
 
 Backup
 -----------------------
-- Lazyly create second level directories in repository dir. Saves disk space for small repos.
+- Include Total Time (and throughput statistics) in -vt output ("how long did my cron backup run?")
+- Lazyly create second level directories (or any?) in repository dir. Saves disk space for small repos.
 - Automatically exclude cache file and repository from backup
 - Pinuts:
   - ACL (see dev branch)
   - Write report file after backup
+- ctrl-c should remove lock file
+- use less fs meta data: use only one xattr for mtime/checksum and perhaps a shorter key name
+
+Small Footprint
+-----------------------
+- Allow "compact format" of repository with much lower number of directories:
+- for "SOHO" use: Not that many files are expected
+- small NAS devices do not have much RAM for FS-structure cache
 
 Garbage collection
 -----------------------
@@ -33,6 +43,9 @@ Meta
 
 Funny optimizations
 -----------------------
+- Larger Chunk size when transferring
+- Use "native" read/write (can we tell the OS to not cache the output?) instead of fread/fwrite
 - Backup: Sort dir entries by inode
 - Backup: Store smaller files within tree file
 - Restore files in the order of their storage directories (i.e. SHA-1 digests)
+- Multi-Threading: Scanning / Compressing / Writing can be de-coupled
