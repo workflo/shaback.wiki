@@ -19,7 +19,7 @@ Backup
 
 Small Footprint
 -----------------------
-- Allow "compact format" of repository with much lower number of directories:
+- Allow [[Compact format]] of repository with much lower number of directories:
 - for "SOHO" use: Not that many files are expected
 - small NAS devices do not have much RAM for FS-structure cache
 
