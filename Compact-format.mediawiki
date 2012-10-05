@@ -1,0 +1,19 @@
+Justification of a compact repository format.
+
+Backup source is a local SSD. Repository is on a Qnap TS-210 with 256MB RAM, 800 Mhz ARM something. Mounted via NFS on a 100Mbit network.
+
+Backup source is about 100GB of normal Linux installation with source files and some VM images.
+
+{|
+! . !! Current xx/yy/... !! xx/... !! xxx/...  !! Remarks
+|-
+|shaback init|| 1m14.214s ||   0m0.265s ||  0m7.226s || Much, much faster
+|-
+|du -sk ||   263192 ||            1048 ||      16476 || Much, much smaller. Directory structure does not fit into RAM
+|-
+|shaback backup ||   1m18.371s ||            0m28.492s || 0m31.203s || ca. 125MB, mixed files
+|-
+|shaback gc ||  3m22.247s ||      0m36.271s || ? || System is Bound to directory traversal
+|-
+fill-feeling || sparse, traversal slow || hand-full of files in each directory || about 100 files in each directory || Last column feels right :)
+|}
