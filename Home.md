@@ -2,5 +2,5 @@
 * [[Quick start]]
 * [[Configuration]]
 * [[Development]]
-* [[TODO]]: [[Compact Format]]
+* [[TODO]]
 * [[License]]
