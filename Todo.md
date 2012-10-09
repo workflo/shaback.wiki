@@ -17,15 +17,10 @@ Backup
 - ctrl-c should remove lock file
 - use less fs meta data: use only one xattr for mtime/checksum and perhaps a shorter key name
 
-Small Footprint
------------------------
-- Allow [[Compact format]] of repository with much lower number of directories:
-- for "SOHO" use: Not that many files are expected
-- small NAS devices do not have much RAM for FS-structure cache
-
 Garbage collection
 -----------------------
 - FSCK
+- Show "deduplication rate": How much of actual recoverable data is there? How much of a disk image is different?
 
 Config
 -----------------------
