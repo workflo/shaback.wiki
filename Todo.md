@@ -65,3 +65,7 @@ Efficient, Net-Based recovery over TCP
 - Server and Client use efficient zero-overhead TCP communication
 - Server can "look ahead" and load files to be transferred to the client
 - Client just writes files quickly ...
+
+Idea: Use libtar (http://www.feep.net/libtar/) / libtar-ng (http://git.fedorahosted.org/cgit/libtar-ng.git) to create a regular tar stream for extracted files. Transport that over TCP (plainly or by HTTP), use tar to extract in the target...
+
+Unfortunately, the those tar libraries are very easy to use for (un)packing regular files. Providing the data streams yourself requires some trickery (there are read/write callbacks). In any case; The tar file structure and special file-type handling is worth a read.
