@@ -2,7 +2,7 @@ Restore
 -----------------------
 - "show dir" command that uses read cache
 - Optimization: Restore xattr as well
-- Have a web GUI
+- Have a (web) GUI
 - Search for different versions of a given file (by name)
 - Show how much is to be transferred during recovery, show progress bar and ETA
 
@@ -68,8 +68,8 @@ Efficient, Net-Based recovery over TCP
 
 Idea: Use libtar (http://www.feep.net/libtar/) / libtar-ng (http://git.fedorahosted.org/cgit/libtar-ng.git) to create a regular tar stream for extracted files. Transport that over TCP (plainly or by HTTP), use tar to extract in the target...
 
-Unfortunately, the those tar libraries are very easy to use for (un)packing regular files. Providing the data streams yourself requires some trickery (there are read/write callbacks). In any case; The tar file structure and special file-type handling is worth a read.
+Unfortunately, those tar libraries are very easy to use for (un)packing regular files. Providing the data streams yourself requires some trickery (there are read/write callbacks). In any case; The tar file structure and special file-type handling is worth a read.
 
-**Actually I have already started working on a similar approch: https://github.com/workflo/shaback/tree/remote**
+**Actually I have already started working on a similar approach: https://github.com/workflo/shaback/tree/remote**
 I started by refactoring all code actually accessing the repo out of the Repository class and into either LocalRepository or RemoteSshRepository. For remote repos all "commands" are passed via TCP to the remote end using a very simple line based command/response protocol. 
 Maybe we can even get rid of those cache files this way :)
