@@ -76,6 +76,8 @@ Unfortunately, those tar libraries are very easy to use for (un)packing regular 
 
 Unfortunately cpio has a file size limit of 4GB which renders it useless for us :(
 
+See also: http://search.cpan.org/~pixel/Archive-Cpio/
+
 **Actually I have already started working on a similar approach: https://github.com/workflo/shaback/tree/remote**
 I started by refactoring all code actually accessing the repo out of the Repository class and into either LocalRepository or RemoteSshRepository. For remote repos all "commands" are passed via TCP to the remote end using a very simple line based command/response protocol. 
 Maybe we can even get rid of those cache files this way :)
