@@ -70,7 +70,10 @@ Idea: Use libtar (http://www.feep.net/libtar/) / libtar-ng (http://git.fedorahos
 
 Unfortunately, those tar libraries are very easy to use for (un)packing regular files. Providing the data streams yourself requires some trickery (there are read/write callbacks). In any case; The tar file structure and special file-type handling is worth a read.
 
+**tar** has a rigidly limited file name length of about 250 bytes, so it's of no use here :(
+
 **cpio** might actually be a good candidate as it has no limit on the filename as tar unfortunately has: http://people.freebsd.org/~kientzle/libarchive/man/cpio.5.txt
+
 Unfortunately cpio has a file size limit of 4GB which renders it useless for us :(
 
 **Actually I have already started working on a similar approach: https://github.com/workflo/shaback/tree/remote**
