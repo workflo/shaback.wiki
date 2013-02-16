@@ -1,6 +1,7 @@
 * [[Installation]]
 * [[Quick start]]
 * [[Configuration]]
+* [[Remote Desaster Recovery]]
 * [[Development]]
 * [[TODO]]
 * [[License]]
