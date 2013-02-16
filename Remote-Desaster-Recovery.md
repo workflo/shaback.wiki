@@ -1,6 +1,6 @@
 Desaster recovery from a remote repository can be extremely time consuming because of the many network roundtrips necessary to restore those thausends of small files.
 
-To work around this issue shaback can recover to a [cpio](http://en.wikipedia.org/wiki/Cpio) stream insted of directly recovering to your local filesystem. As a prerequisit you need to have shaback installed on your remote repository server, NAS or whatever.
+To work around this issue shaback can recover to a [cpio](http://en.wikipedia.org/wiki/Cpio) stream instead of directly recovering to your local filesystem. As a prerequisit you need to have shaback installed on your remote repository server, NAS or whatever.
 
 Call shaback remotely by ssh and pipe the cpio output into your local cpio command to perform a desaster recovery:
 
