@@ -3,8 +3,6 @@ Restore
 - "show dir" command that uses read cache
 - Have a (web) GUI
 - Search for different versions of a given file (by name)
-- Show how much is to be transferred during recovery, show progress bar and ETA
-  - Store accumulated file sizes in index files.
 
 Backup
 -----------------------
