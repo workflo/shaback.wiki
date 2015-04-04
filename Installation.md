@@ -23,7 +23,7 @@ You need to install XCode and [MacPorts](http://www.macports.org/) first.
 
 Building shaback on Windows is still work in progress. But the following setup looks quite promising:
 
-- Visual Studio C++ (Express) 2010
+- Visual Studio C++ (Express) 2010: https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx
 - git: http://code.google.com/p/msysgit/downloads/list?can=3&q=official+Git
 - Lua: http://code.google.com/p/luaforwindows/downloads/list
 - ZLib: http://gnuwin32.sourceforge.net/packages/zlib.htm
