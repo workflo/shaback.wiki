@@ -76,8 +76,8 @@ Unfortunately cpio has a file size limit of 4GB which renders it useless for us 
 
 See also: http://search.cpan.org/~pixel/Archive-Cpio/
 
-**pax** pax was supposed to become the new tar: http://en.wikipedia.org/wiki/Tar_%28computing%29#Limitations
-but unfortunately the commonly installed tool `pax` does not support the new **pax** format: http://en.wikipedia.org/wiki/Pax_%28Unix%29#Format_support
+**pax** pax was supposed to become the new tar: [tar limitations](http://en.wikipedia.org/wiki/Tar_%28computing%29#Limitations),
+but unfortunately the commonly installed tool `pax` does not support the new _pax_ format: [pax format support](http://en.wikipedia.org/wiki/Pax_%28Unix%29#Format_support)
 
 See [[Remote Desaster Recovery]].
 
