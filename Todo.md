@@ -76,6 +76,9 @@ Unfortunately cpio has a file size limit of 4GB which renders it useless for us 
 
 See also: http://search.cpan.org/~pixel/Archive-Cpio/
 
+**pax** pax was supposed to become the new tar: http://en.wikipedia.org/wiki/Tar_%28computing%29#Limitations
+but unfortunately the commonly installed tool `pax` does not support the new **pax** format: http://en.wikipedia.org/wiki/Pax_%28Unix%29#Format_support
+
 See [[Remote Desaster Recovery]].
 
 **Actually I have already started working on a similar approach: https://github.com/workflo/shaback/tree/remote**
