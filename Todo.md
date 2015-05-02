@@ -70,9 +70,9 @@ Unfortunately, those tar libraries are very easy to use for (un)packing regular 
 
 **tar** has a rigidly limited file name length of about 250 bytes, so it's of no use here :(
 
-**cpio** might actually be a good candidate as it has no limit on the filename as tar unfortunately has: http://people.freebsd.org/~kientzle/libarchive/man/cpio.5.txt
+**cpio** might actually be a good candidate as it has no limit on the filename as tar has: http://people.freebsd.org/~kientzle/libarchive/man/cpio.5.txt
 
-Unfortunately cpio has a file size limit of 8 GB ("odc" format) which renders it (almost) useless for us :(
+Unfortunately cpio has a [file size limit of 8 GB](http://en.wikipedia.org/wiki/Cpio#POSIX_standardization) ("odc" format) which renders it (almost) useless for us :(
 
 See also: http://search.cpan.org/~pixel/Archive-Cpio/
 
