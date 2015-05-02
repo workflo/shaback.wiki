@@ -6,4 +6,4 @@ Call shaback remotely by ssh and pipe the cpio output into your local cpio comma
 
         ssh ${REMOTE_REPO} shaback restore --cpio ${ID} | cpio -divm
 
-However, there is one major drawback here: cpio cannot handle files larger than 4GB-1. You will receive errors when trying to do so. These files will be skipped and thus should be restored later on using the regular recovery mode.
+However, there is one major drawback here: cpio cannot handle files larger than 8 GB -1. You will receive an error for each individual file when trying to do so. These files will be skipped and thus should be restored later on using the regular recovery mode.
