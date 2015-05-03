@@ -7,3 +7,7 @@ Call shaback remotely by ssh and pipe the cpio output into your local cpio comma
         ssh ${REMOTE_REPO} shaback restore --cpio ${ID} | cpio -divm
 
 However, there is one major drawback here: cpio cannot handle files larger than 8 GB -1. You will receive an error for each individual file when trying to do so. These files will be skipped and thus should be restored later on using the regular recovery mode.
+
+If the above mentioned 8 GB limitation is a concern, shaback provides an alternate export format that can be read by this perl script: [shaback-recover](https://github.com/workflo/shaback/blob/master/perl-recover/shaback-recover)
+
+        ssh ${REMOTE_REPO} shaback restore --shaback ${ID} | shaback-recover
