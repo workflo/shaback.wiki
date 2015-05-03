@@ -10,4 +10,5 @@ However, there is one major drawback here: cpio cannot handle files larger than 
 
 If the above mentioned 8 GB limitation is a concern, shaback provides an alternate export format that can be read by this perl script: [shaback-recover](https://github.com/workflo/shaback/blob/master/perl-recover/shaback-recover)
 
-        ssh ${REMOTE_REPO} shaback restore --shaback ${ID} | shaback-recover
+        wget https://raw.githubusercontent.com/workflo/shaback/master/perl-recover/shaback-recover -q
+        ssh ${REMOTE_REPO} shaback restore --shaback ${ID} | perl shaback-recover
