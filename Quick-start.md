@@ -85,6 +85,13 @@ Go to the directory where you want the restored file to be stored and start rest
 
     shaback restore <ID or index_file>
 
+Garbage Collection
+---------------------------
+
+When old backups have been deleted (i.e., if their index files have been deleted from the `<REPO_DIR>/index/` directory) running a garbage collection will remove all unneeded files from the `<REPO_DIR>/files/` directory.
+
+    shaback gc
+
 How it works
 ===========================
 
