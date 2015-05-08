@@ -12,7 +12,6 @@ Backup
 - Pinuts:
   - ACL (see dev branch)
   - Write report file after backup
-- ctrl-c should remove lock file
 - use less fs meta data: use only one xattr for mtime/checksum and perhaps a shorter key name
 
 Garbage collection
