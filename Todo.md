@@ -79,6 +79,8 @@ See also: http://search.cpan.org/~pixel/Archive-Cpio/
 **pax** pax was supposed to become the new tar: [tar limitations](http://en.wikipedia.org/wiki/Tar_%28computing%29#Limitations),
 but unfortunately the commonly installed tool `pax` does not support the new _pax_ format: [pax format support](http://en.wikipedia.org/wiki/Pax_%28Unix%29#Format_support)
 
+See also: https://www.gnu.org/software/tar/manual/html_section/tar_72.html#SEC152, https://www.gnu.org/software/tar/manual/html_section/tar_68.html
+
 See [[Remote Desaster Recovery]].
 
 **Actually I have already started working on a similar approach: https://github.com/workflo/shaback/tree/remote**
