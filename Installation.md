@@ -2,7 +2,7 @@
 
 ## Debian
 
-    sudo apt-get install cmake g++ libssl-dev libz-dev liblua5.1-dev libgdbm-dev libbz2-dev liblzma-dev dialog
+    sudo apt-get install cmake g++ libssl-dev libz-dev liblua5.1-dev libgdbm-dev libbz2-dev liblzma-dev libncurses-dev
     # Optionally:
     sudo apt-get install liblzma-dev
 
