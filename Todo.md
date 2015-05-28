@@ -1,7 +1,6 @@
 Restore
 -----------------------
 - "show dir" command that uses read cache
-- Have a (web) GUI
 - Search for different versions of a given file (by name)
 
 Backup
