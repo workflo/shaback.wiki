@@ -2,7 +2,8 @@
 
 ## Debian
 
-    sudo apt-get install cmake g++ libssl-dev libz-dev liblua5.1-dev libgdbm-dev libbz2-dev liblzma-dev libncurses-dev
+    sudo apt-get install cmake g++ libssl-dev libz-dev liblua5.1-dev \
+         libgdbm-dev libbz2-dev liblzma-dev libncurses-dev
     # Optionally:
     sudo apt-get install liblzma-dev
 
@@ -10,7 +11,7 @@
 
 You need to install XCode and [MacPorts](http://www.macports.org/) first.
 
-	sudo port install cmake lua gdbm openssl zlib bzip2
+	sudo port install cmake lua gdbm openssl zlib bzip2 ncurses
 
 # Build from source
 
