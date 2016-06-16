@@ -2,8 +2,9 @@
 
 ## Debian
 
-    sudo apt-get install cmake g++ libssl-dev libz-dev liblua5.1-dev \
-         libgdbm-dev libbz2-dev liblzma-dev libncurses-dev
+    sudo apt-get install -y cmake g++ libssl-dev libz-dev liblua5.1-dev \
+         libgdbm-dev libbz2-dev liblzma-dev libncurses-dev git
+
     # Optionally:
     sudo apt-get install liblzma-dev
 
@@ -15,7 +16,8 @@ You need to install XCode and [MacPorts](http://www.macports.org/) first.
 
 # Build from source
 
-	cd src
+        git clone https://github.com/workflo/shaback.git
+	cd shaback/src
 	cmake .
 	make
 	sudo make install
