@@ -16,7 +16,7 @@ You need to install XCode and [MacPorts](http://www.macports.org/) first.
 
 # Build from source
 
-        git clone https://github.com/workflo/shaback.git
+	git clone https://github.com/workflo/shaback.git
 	cd shaback/src
 	cmake .
 	make
