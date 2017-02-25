@@ -45,8 +45,9 @@ The file format is that of a standard Java(tm) properties file with the followin
 Libraries used
 ---------------------------
 
-- openssl: http://www.openssl.org/docs/
-- zlib: http://zlib.net/manual.html
+- openssl (optional): http://www.openssl.org/docs/
+- zlib (optional): http://zlib.net/manual.html
 - bzip2: http://bzip.org/docs.html
 - GDBM: http://www.gnu.org.ua/software/gdbm/manual/gdbm.html
-- Lua: http://www.lua.org/manual/5.1/
+- Lua 5.1: http://www.lua.org/manual/5.1/
+- ncurses (optional): https://www.gnu.org/software/ncurses/
