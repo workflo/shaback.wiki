@@ -95,9 +95,22 @@ Go to the directory where you want the restored file to be stored and start rest
 Garbage Collection
 ---------------------------
 
+Delete all but the latest `n` backups:
+
+    shaback history --keep=20
+
 When old backups have been deleted (i.e., if their index files have been deleted from the `<REPO_DIR>/index/` directory) running a garbage collection will remove all unneeded files from the `<REPO_DIR>/files/` directory.
 
     shaback gc
+
+Check backups for consistency
+=============================
+
+It is highly recommended to check all repositories for internal consistency from time to time:
+
+    shaback test-restore -at
+
+This checks all hash digests and ensures no file is missing in your repo.
 
 How it works
 ===========================
