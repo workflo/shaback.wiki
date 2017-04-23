@@ -12,7 +12,7 @@
 
 You need to install XCode and [MacPorts](http://www.macports.org/) first.
 
-	sudo port install cmake lua gdbm openssl zlib bzip2 ncurses
+	sudo port install cmake lua gdbm openssl zlib bzip2 ncurses zstd
 
 # Build from source
 
