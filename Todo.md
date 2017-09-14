@@ -34,6 +34,7 @@ Meta
 
 Funny optimizations
 -----------------------
+- Split repo into meta data / content to speed up meta data traversion
 - Larger Chunk size when transferring
 - Use "native" read/write (can we tell the OS to not cache the output?) instead of fread/fwrite
 - Backup: Sort dir entries by inode
