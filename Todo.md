@@ -1,6 +1,5 @@
 Restore
 -----------------------
-- "show dir" command that uses read cache
 - Search for different versions of a given file (by name)
 
 Backup
@@ -15,7 +14,6 @@ Backup
 
 Garbage collection
 -----------------------
-- FSCK
 - Show "deduplication rate": How much of actual recoverable data is there? How much of a disk image is different?
 
 Config
@@ -34,7 +32,6 @@ Meta
 
 Funny optimizations
 -----------------------
-- Split repo into meta data / content to speed up meta data traversion
 - Larger Chunk size when transferring
 - Use "native" read/write (can we tell the OS to not cache the output?) instead of fread/fwrite
 - Backup: Sort dir entries by inode
