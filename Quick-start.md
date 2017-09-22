@@ -79,18 +79,10 @@ After each backup run you'll find the new root index file under `<REPO_DIR>/inde
 
 Recover from backup
 ---------------------------
-If shaback was compiled with `ncurses` you can use the console UI like this:
 
-    shaback restore -r <REPO_DIR> --gui
-
-This lets you select the backup set, version and directory you want to restore
-to the current working directory.
-
-Without `ncurses` compiled in, the following applies:
-To recover directories from the repository you need to know either the backup ID that was reported after the respective backup run or the name of the root index file from your `<REPO_DIR>/index/` directory (which actually contains the before-mentioned ID).
 Go to the directory where you want the restored file to be stored and start restoring:
 
-    shaback restore <ID or index_file>
+    shaback restore <path to .shabackup file> [directories | files] -vt
 
 Garbage Collection
 ---------------------------
