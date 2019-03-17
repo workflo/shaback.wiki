@@ -11,6 +11,17 @@ Call shaback remotely by ssh and pipe the cpio output into your local cpio comma
 
 However, there is one major drawback here: cpio cannot handle files larger than 8 GB -1. You will receive an error for each individual file when trying to do so. These files will be skipped and thus should be restored later on using the regular recovery mode.
 
+Partial download from remote backup location (rsync)
+----------------------------------------------
+Fetch all the needed meta files from your remote backup repo:
+
+        REMOTE_REPO=user@remote.backup.location:/home/mybackups/repo
+        LOCAL_REPO=/tmp/local-repo
+        mkdir -p $LOCAL_REPO; cd $LOCAL_REPO
+        rsync -av -e ssh $REMOTE/repo.properties $REMOTE/password $REMOTE_REPO/index .
+        shaback list-files index/the-backup-set.shabackup > recovery-filelist.txt
+        rsync -av -e ssh --files-from=recovery-filelist.txt $REMOTE_REPO/ .
+
 Shaback streaming export format
 ----------------------------------
 
