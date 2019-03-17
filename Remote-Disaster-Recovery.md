@@ -18,7 +18,7 @@ the initial repo: compression, encryption, crypto password and directory format)
 
         REMOTE_REPO=user@remote.backup.location:/home/mybackups/repo
         LOCAL_REPO=/tmp/local-repo
-        mkdir -p $LOCAL_REPO && cd $LOCAL_REPO && shaback init
+        shaback init -r $LOCAL_REPO && cd $LOCAL_REPO
 
 Choose the backup set you want to recover and fetch the shabackup file:
 
