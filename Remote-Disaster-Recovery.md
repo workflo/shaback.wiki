@@ -22,6 +22,7 @@ If the above mentioned 8 GB limitation is of concern, shaback provides an altern
 
 Partial download from remote backup location (rsync)
 ----------------------------------------------
+(WARNING: This approach does not work with _split files_!)
 Prepare a temporary local repo (be sure to use the exact shaback init options you used to create
 the initial repo: compression, encryption, crypto password and directory format):
 
