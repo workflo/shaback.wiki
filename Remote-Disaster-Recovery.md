@@ -13,13 +13,20 @@ However, there is one major drawback here: cpio cannot handle files larger than 
 
 Partial download from remote backup location (rsync)
 ----------------------------------------------
-Fetch all the needed meta files from your remote backup repo:
-
+Prepare a temporary local repo (be sure to use the exact shaback init options you used to create
+the initial repo: compression, encryption, crypto password and directory format):
         REMOTE_REPO=user@remote.backup.location:/home/mybackups/repo
         LOCAL_REPO=/tmp/local-repo
-        mkdir -p $LOCAL_REPO; cd $LOCAL_REPO
-        rsync -av -e ssh $REMOTE/repo.properties $REMOTE/password $REMOTE_REPO/index .
-        shaback list-files index/the-backup-set.shabackup > recovery-filelist.txt
+        mkdir -p $LOCAL_REPO && cd $LOCAL_REPO && shaback init
+
+Choose the backup set you want to recover and fetch the shabackup file:
+        INDEX_FILE=index-file-to-be-recovered.shabackup
+        rsync -ave ssh $REMOTE_REPO/index/$INDEX_FILE index/
+
+Export the list of files needed to be downloaded:
+        shaback -r $LOCAL_REPO list-files $INDEX_FILE > recovery-filelist.txt
+
+Download the files:
         rsync -av -e ssh --files-from=recovery-filelist.txt $REMOTE_REPO/ .
 
 Shaback streaming export format
